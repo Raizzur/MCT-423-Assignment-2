@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "author": "AI course project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledA",
+      "top": -230,
+      "left": 20,
+      "attrs": {
+        "color": "red",
+        "label": "A"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rA",
+      "top": -140,
+      "left": 10,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledB",
+      "top": -230,
+      "left": 90,
+      "attrs": {
+        "color": "yellow",
+        "label": "B"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rB",
+      "top": -140,
+      "left": 80,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledC",
+      "top": -230,
+      "left": 160,
+      "attrs": {
+        "color": "green",
+        "label": "C"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rC",
+      "top": -140,
+      "left": 150,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledD",
+      "top": -230,
+      "left": 230,
+      "attrs": {
+        "color": "blue",
+        "label": "D"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rD",
+      "top": -140,
+      "left": 220,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnM",
+      "top": 20,
+      "left": -140,
+      "attrs": {
+        "color": "green",
+        "label": "M"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnL",
+      "top": 80,
+      "left": -140,
+      "attrs": {
+        "color": "green",
+        "label": "L"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnR",
+      "top": 140,
+      "left": -140,
+      "attrs": {
+        "color": "green",
+        "label": "R"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnS",
+      "top": 200,
+      "left": -140,
+      "attrs": {
+        "color": "green",
+        "label": "S"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:13",
+      "rA:2",
+      "green",
+      []
+    ],
+    [
+      "rA:1",
+      "ledA:A",
+      "green",
+      []
+    ],
+    [
+      "ledA:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:12",
+      "rB:2",
+      "green",
+      []
+    ],
+    [
+      "rB:1",
+      "ledB:A",
+      "green",
+      []
+    ],
+    [
+      "ledB:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:11",
+      "rC:2",
+      "green",
+      []
+    ],
+    [
+      "rC:1",
+      "ledC:A",
+      "green",
+      []
+    ],
+    [
+      "ledC:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:10",
+      "rD:2",
+      "green",
+      []
+    ],
+    [
+      "rD:1",
+      "ledD:A",
+      "green",
+      []
+    ],
+    [
+      "ledD:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:6",
+      "btnM:1.l",
+      "blue",
+      []
+    ],
+    [
+      "btnM:2.l",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:7",
+      "btnL:1.l",
+      "blue",
+      []
+    ],
+    [
+      "btnL:2.l",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:8",
+      "btnR:1.l",
+      "blue",
+      []
+    ],
+    [
+      "btnR:2.l",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:9",
+      "btnS:1.l",
+      "blue",
+      []
+    ],
+    [
+      "btnS:2.l",
+      "uno:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
